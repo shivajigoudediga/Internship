@@ -1,0 +1,289 @@
+/* Animations for Hospital Auth System */
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Slide In From Top */
+@keyframes slideInFromTop {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Slide In From Bottom */
+@keyframes slideInFromBottom {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Slide In From Left */
+@keyframes slideInFromLeft {
+  from {
+    transform: translateX(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Slide In From Right */
+@keyframes slideInFromRight {
+  from {
+    transform: translateX(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Scale Up Animation */
+@keyframes scaleUp {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Shake Animation */
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  10%, 30%, 50%, 70%, 90% {
+    transform: translateX(-5px);
+  }
+  20%, 40%, 60%, 80% {
+    transform: translateX(5px);
+  }
+}
+
+/* Bounce Animation */
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-20px);
+  }
+  60% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Rotate Animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Animation Classes */
+.animate-fadeIn {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.animate-slideFromTop {
+  animation: slideInFromTop 0.8s ease forwards;
+}
+
+.animate-slideFromBottom {
+  animation: slideInFromBottom 0.8s ease forwards;
+}
+
+.animate-slideFromLeft {
+  animation: slideInFromLeft 0.8s ease forwards;
+}
+
+.animate-slideFromRight {
+  animation: slideInFromRight 0.8s ease forwards;
+}
+
+.animate-scaleUp {
+  animation: scaleUp 0.8s ease forwards;
+}
+
+.animate-pulse {
+  animation: pulse 1.5s infinite;
+}
+
+.animate-shake {
+  animation: shake 0.5s;
+}
+
+.animate-bounce {
+  animation: bounce 1s;
+}
+
+.animate-rotate {
+  animation: rotate 1s linear infinite;
+}
+
+/* Delay Classes */
+.delay-100 {
+  animation-delay: 100ms;
+}
+
+.delay-200 {
+  animation-delay: 200ms;
+}
+
+.delay-300 {
+  animation-delay: 300ms;
+}
+
+.delay-400 {
+  animation-delay: 400ms;
+}
+
+.delay-500 {
+  animation-delay: 500ms;
+}
+
+/* Login/Signup Specific Animations */
+.auth-container {
+  animation: scaleUp 0.5s ease forwards;
+}
+
+.auth-container h2 {
+  animation: slideInFromTop 0.6s ease forwards;
+}
+
+.auth-container .form-group {
+  opacity: 0;
+  animation: slideInFromRight 0.5s ease forwards;
+}
+
+.auth-container .form-group:nth-child(1) {
+  animation-delay: 100ms;
+}
+
+.auth-container .form-group:nth-child(2) {
+  animation-delay: 200ms;
+}
+
+.auth-container .form-group:nth-child(3) {
+  animation-delay: 300ms;
+}
+
+.auth-container .form-group:nth-child(4) {
+  animation-delay: 400ms;
+}
+
+.auth-container .form-group:nth-child(5) {
+  animation-delay: 500ms;
+}
+
+.auth-container .btn-primary {
+  opacity: 0;
+  animation: fadeIn 0.5s ease forwards;
+  animation-delay: 600ms;
+}
+
+/* Dashboard Specific Animations */
+.dashboard-header {
+  animation: slideInFromTop 0.6s ease forwards;
+}
+
+.profile-card {
+  opacity: 0;
+  animation: scaleUp 0.7s ease forwards;
+  animation-delay: 200ms;
+}
+
+.welcome-card {
+  opacity: 0;
+  animation: slideInFromLeft 0.7s ease forwards;
+  animation-delay: 400ms;
+}
+
+.stat-card {
+  opacity: 0;
+  animation: slideInFromBottom 0.7s ease forwards;
+}
+
+.stat-card:nth-child(1) {
+  animation-delay: 500ms;
+}
+
+.stat-card:nth-child(2) {
+  animation-delay: 600ms;
+}
+
+.stat-card:nth-child(3) {
+  animation-delay: 700ms;
+}
+
+.profile-img, .profile-initials {
+  transition: all 0.3s ease;
+}
+
+.profile-img:hover, .profile-initials:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Interactive Animations */
+.btn-primary:hover {
+  animation: pulse 1.5s infinite;
+}
+
+.navbar-brand:hover {
+  animation: pulse 1.5s;
+}
+
+/* Form validation animations */
+.is-invalid {
+  animation: shake 0.5s;
+}
+
+/* Success message animations */
+.alert-success {
+  animation: slideInFromTop 0.5s ease forwards;
+}
+
+/* Error message animations */
+.alert-danger {
+  animation: shake 0.5s;
+}

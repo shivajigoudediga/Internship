@@ -1,0 +1,224 @@
+/* Dashboard Styles */
+:root {
+  --primary-color: #3498db;
+  --secondary-color: #2ecc71;
+  --accent-color: #f39c12;
+  --doctor-color: #3498db;
+  --patient-color: #2ecc71;
+  --light-gray: #f8f9fa;
+  --dark-gray: #343a40;
+  --box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: var(--box-shadow);
+  transition: all 0.3s ease;
+}
+
+.dashboard-container:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard-header {
+  position: relative;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+}
+
+.doctor-header {
+  background: linear-gradient(135deg, var(--doctor-color), #1a6ca8);
+}
+
+.patient-header {
+  background: linear-gradient(135deg, var(--patient-color), #27ae60);
+}
+
+.profile-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: var(--box-shadow);
+  margin-bottom: 2rem;
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+}
+
+.profile-img-container {
+  position: relative;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid white;
+  box-shadow: var(--box-shadow);
+  transition: all 0.3s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.05);
+}
+
+.profile-initials {
+  width: 150px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: var(--light-gray);
+  color: var(--dark-gray);
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0 auto;
+  border: 5px solid white;
+  box-shadow: var(--box-shadow);
+}
+
+.doctor-profile .profile-initials {
+  background-color: rgba(52, 152, 219, 0.2);
+}
+
+.patient-profile .profile-initials {
+  background-color: rgba(46, 204, 113, 0.2);
+}
+
+.profile-details {
+  padding: 1.5rem;
+}
+
+.profile-name {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.profile-type {
+  display: inline-block;
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.doctor-type {
+  background-color: rgba(52, 152, 219, 0.2);
+  color: var(--doctor-color);
+}
+
+.patient-type {
+  background-color: rgba(46, 204, 113, 0.2);
+  color: var(--patient-color);
+}
+
+.info-table {
+  margin-top: 1rem;
+}
+
+.info-table th {
+  font-weight: 600;
+  color: #6c757d;
+  width: 30%;
+  padding: 0.75rem 0.5rem;
+}
+
+.info-table td {
+  padding: 0.75rem 0.5rem;
+}
+
+.welcome-card {
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.doctor-welcome {
+  background-color: rgba(52, 152, 219, 0.1);
+  border-left: 5px solid var(--doctor-color);
+}
+
+.patient-welcome {
+  background-color: rgba(46, 204, 113, 0.1);
+  border-left: 5px solid var(--patient-color);
+}
+
+.welcome-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--box-shadow);
+}
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.stat-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: var(--box-shadow);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.stat-value {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.doctor-stat .stat-icon {
+  color: var(--doctor-color);
+}
+
+.patient-stat .stat-icon {
+  color: var(--patient-color);
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 1rem;
+  }
+  
+  .profile-img, .profile-initials {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .stats-container {
+    grid-template-columns: 1fr;
+  }
+}
